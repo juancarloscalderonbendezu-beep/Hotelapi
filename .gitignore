@@ -1,0 +1,30 @@
+# Maven / build
+target/
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# Logs
+*.log
+logs/
+
+# Secretos / config local
+.env
+.env.local
+application-local.properties
+application-secret.properties
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Compilados
+*.class
+*.jar
+*.war
